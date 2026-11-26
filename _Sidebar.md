@@ -10,6 +10,8 @@
 - [宿主与硬件](https://github.com/PocketFlutter/pocket-releases/wiki/Host-and-Hardware)
 - [游戏与媒体](https://github.com/PocketFlutter/pocket-releases/wiki/Games-and-Media)
 - [可持续性能优化](https://github.com/PocketFlutter/pocket-releases/wiki/Performance-Loop)
+- [已发布的 SDK 优化](https://github.com/PocketFlutter/pocket-releases/wiki/SDK-Optimizations)
+- [旧项目升级与性能优化](https://github.com/PocketFlutter/pocket-releases/wiki/Optimize-Existing-Projects)
 - [部署与更新](https://github.com/PocketFlutter/pocket-releases/wiki/Deployment-and-Updates)
 - [API 与排障](https://github.com/PocketFlutter/pocket-releases/wiki/API-and-Troubleshooting)
 

@@ -8,6 +8,7 @@
 | --- | --- | --- |
 | 新建 App / Game / 多应用壳 | [安装与首个 App](https://github.com/PocketFlutter/pocket-releases/wiki/Install-and-First-App) | 脚手架文件、类型检查、可交互的首屏 |
 | 接手现有项目 | [项目与 Studio](https://github.com/PocketFlutter/pocket-releases/wiki/Project-and-Studio) | 项目根、入口文件、同步后的 Agent 规则、可复现预览 |
+| 升级或优化已上线的 App / Game | [旧项目升级与性能优化](https://github.com/PocketFlutter/pocket-releases/wiki/Optimize-Existing-Projects) · [已发布的 SDK 优化](https://github.com/PocketFlutter/pocket-releases/wiki/SDK-Optimizations) | SDK 升级与应用改动分开测量，验证旧数据、关键交互和可恢复版本 |
 | 加页面、路由、表单或长列表 | [UI 与导航](https://github.com/PocketFlutter/pocket-releases/wiki/UI-and-Navigation) | 导航返回、滚动保留、焦点和 IME 的实际验证 |
 | 加硬件、网络或 Worker | [宿主与硬件](https://github.com/PocketFlutter/pocket-releases/wiki/Host-and-Hardware) · [运行时与目标](https://github.com/PocketFlutter/pocket-releases/wiki/Runtime-and-Targets) | 能力声明、提供方注册、成功与拒绝路径，以及取消或清理 |
 | 改游戏输入、图形、视频或视觉小说 | [游戏与媒体](https://github.com/PocketFlutter/pocket-releases/wiki/Games-and-Media) | 真正的输入和可观察帧变化、媒体生命周期、目标端记录 |
