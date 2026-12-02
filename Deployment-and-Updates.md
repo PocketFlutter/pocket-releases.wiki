@@ -31,6 +31,7 @@ npm run build:wechat -- --project-root=/absolute/path/to/my-app --outdir=/absolu
 2. 用 Studio 的版本发布功能或 SDK 签名工具生成发布目录。先上传不可变内容，再更新可变的发布索引。核对目标能读取索引和包，索引指向与签名一致的内容。
 3. 宿主配置 `PocketUpdateConfig`。应用 JS 有更新界面时，使用集成环境中 `@pocket/devtools_ui/updates` 导出的 `createPocketUpdateClient(host)` 做 `check()`、`apply()` 和 `rollback()`，接入真实更新能力。范围敏感时用 `checkCodeOnly()`、`checkResource(resource)`。只有精确的单资源或纯代码变化才能通过相应检查。
 4. 在安装了旧版本的实际宿主上验收下载、验签、启动和新画面。另测缺失资源、签名或 ABI 不符、断网和回滚，记录最终启动的构建号。原生插件或宿主权限变化走宿主重新构建分发。
+5. 如果移动端宿主需要为**所有小程序透明热更官方 JS/TS 运行时包（Layer 1）与资源包（Layer 2）**，请在宿主中单独配置 `PocketRuntimeDepCoordinator`（与业务小程序 `PocketAppConfig.updates` 分开），按宿主 Layer 3–4 基线同步与隔离回滚；详情见 [SDK 官方依赖热更配置](https://github.com/PocketFlutter/pocket-releases/wiki/Runtime-Deps-Hot-Update)。
 
 [更新模式](https://github.com/PocketFlutter/pocket-releases/blob/main/docs/PACKAGE_UPDATE_MODES.md) · [发布信任策略](https://github.com/PocketFlutter/pocket-releases/blob/main/docs/RELEASE_TRUST_POLICY.md) · [Studio 签名预览](https://github.com/PocketFlutter/pocket-releases/blob/main/docs/STUDIO_SIGNED_PREVIEW.md)
 
