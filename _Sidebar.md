@@ -15,6 +15,7 @@
 - [部署与更新](https://github.com/PocketFlutter/pocket-releases/wiki/Deployment-and-Updates)
 - [SDK 官方依赖热更](https://github.com/PocketFlutter/pocket-releases/wiki/Runtime-Deps-Hot-Update)
 - [局域网远程日志调试](https://github.com/PocketFlutter/pocket-releases/wiki/LAN-Remote-Log)
+- [原生桥接、VR 投屏与混合路由](https://github.com/PocketFlutter/pocket-releases/wiki/Native-Bridge-and-VR-Display)
 - [API 与排障](https://github.com/PocketFlutter/pocket-releases/wiki/API-and-Troubleshooting)
 
 [GitHub Releases](https://github.com/PocketFlutter/pocket-releases/releases) · [Markdown 原文](https://github.com/PocketFlutter/pocket-releases/tree/main/docs/manual)
