@@ -14,6 +14,7 @@
 - [旧项目升级与性能优化](https://github.com/PocketFlutter/pocket-releases/wiki/Optimize-Existing-Projects)
 - [部署与更新](https://github.com/PocketFlutter/pocket-releases/wiki/Deployment-and-Updates)
 - [SDK 官方依赖热更](https://github.com/PocketFlutter/pocket-releases/wiki/Runtime-Deps-Hot-Update)
+- [局域网远程日志调试](https://github.com/PocketFlutter/pocket-releases/wiki/LAN-Remote-Log)
 - [API 与排障](https://github.com/PocketFlutter/pocket-releases/wiki/API-and-Troubleshooting)
 
 [GitHub Releases](https://github.com/PocketFlutter/pocket-releases/releases) · [Markdown 原文](https://github.com/PocketFlutter/pocket-releases/tree/main/docs/manual)

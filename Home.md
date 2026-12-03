@@ -19,6 +19,7 @@
 | 给旧 App 或 Game 升级 SDK 并逐项优化 | [旧项目升级与性能优化](https://github.com/PocketFlutter/pocket-releases/wiki/Optimize-Existing-Projects) |
 | 部署 Web 或微信产物、发布签名更新 | [部署与更新](https://github.com/PocketFlutter/pocket-releases/wiki/Deployment-and-Updates) |
 | 配置 Layer 1–2 官方依赖热更（与业务更新分离） | [SDK 官方依赖热更配置](https://github.com/PocketFlutter/pocket-releases/wiki/Runtime-Deps-Hot-Update) |
+| 局域网开发时自动回写远程日志回调、实时看 Flutter 与 Guest 日志 | [局域网远程日志调试](https://github.com/PocketFlutter/pocket-releases/wiki/LAN-Remote-Log) |
 | 查 API、定位问题、核对版本差异 | [API 与排障](https://github.com/PocketFlutter/pocket-releases/wiki/API-and-Troubleshooting) |
 
 ### 版本与证据
