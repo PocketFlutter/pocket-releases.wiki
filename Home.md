@@ -13,6 +13,7 @@
 | 搭建应用壳、导航、列表、输入和主题 | [UI 与导航](https://github.com/PocketFlutter/pocket-releases/wiki/UI-and-Navigation) |
 | 了解 Guest、资源包、Worker 与运行目标 | [运行时与目标平台](https://github.com/PocketFlutter/pocket-releases/wiki/Runtime-and-Targets) |
 | 接入 Flutter、硬件、权限和系统能力 | [宿主与硬件](https://github.com/PocketFlutter/pocket-releases/wiki/Host-and-Hardware) |
+| 配置屏幕旋转、系统栏、亮度、外链、设备信息与防截屏 | [宿主平台能力指南](https://github.com/PocketFlutter/pocket-releases/wiki/Platform-Capabilities) |
 | 做游戏、视听互动或视觉小说 | [游戏与媒体](https://github.com/PocketFlutter/pocket-releases/wiki/Games-and-Media) |
 | 优化 App 或 Game 并验证改动收益 | [可持续性能优化](https://github.com/PocketFlutter/pocket-releases/wiki/Performance-Loop) |
 | 查询已发布的 SDK 性能改动及生效条件 | [已发布的 SDK 优化](https://github.com/PocketFlutter/pocket-releases/wiki/SDK-Optimizations) |

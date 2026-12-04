@@ -8,6 +8,7 @@
 - [UI 与导航](https://github.com/PocketFlutter/pocket-releases/wiki/UI-and-Navigation)
 - [运行时与目标平台](https://github.com/PocketFlutter/pocket-releases/wiki/Runtime-and-Targets)
 - [宿主与硬件](https://github.com/PocketFlutter/pocket-releases/wiki/Host-and-Hardware)
+- [宿主平台能力指南](https://github.com/PocketFlutter/pocket-releases/wiki/Platform-Capabilities)
 - [游戏与媒体](https://github.com/PocketFlutter/pocket-releases/wiki/Games-and-Media)
 - [可持续性能优化](https://github.com/PocketFlutter/pocket-releases/wiki/Performance-Loop)
 - [已发布的 SDK 优化](https://github.com/PocketFlutter/pocket-releases/wiki/SDK-Optimizations)
