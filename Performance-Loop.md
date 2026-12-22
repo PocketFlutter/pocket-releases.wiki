@@ -27,6 +27,25 @@ npm run probe -- --width=360 --height=600 --hotspots=60 --tap=180,524
 - 支持同帧字段的 SDK 可以用 `worstFrame.stagesMs` 解释一次最慢的推进，结合 `overBudgetFrames` 看影响范围。用 `input.worstFrame` 对应排队最久的输入和消费该输入的帧。它只统计引擎队列消费的 Web 移动事件，需另测浏览器回调间隔和输入到可见变化。
 - 字段缺失、样本数为零或探针报告不支持时，记录缺失原因。不要把各阶段的独立 p95 相加。换场景或 DPR 后重新采样，再单独关闭一个可疑图层，固定输入和画质复测。
 
+### 从慢帧定位到具体图层
+
+支持 `frameProfile.diagnosis.overruns` 的 Web SDK 可以区分单次尖峰和反复超预算的工作。部署前检查报告字段，旧运行时和旧 Worker 可能没有该对象。在结束操作后从帧回调外读取一次。
+
+```js
+const { frameProfile: p } = await runtime.stats()
+const slow = p?.diagnosis?.overruns
+if (slow && p.sampleCount) {
+  console.table(slow.dominantStageCounts)
+  console.log(p.overBudgetFrames, slow.unattributedFrames, slow.repeatedStages)
+  console.log(slow.topContributor, slow.message, p.input?.worstResponseFrame)
+}
+```
+
+- `dominantStageCounts` 只统计超预算帧。计数之和加上 `unattributedFrames` 应等于 `overBudgetFrames`。某个阶段在至少两帧耗时最高才进入 `repeatedStages`，不要求连续。
+- `topContributor.totalMs` 是该阶段在全部超预算帧的累计耗时，包含帧预算内那部分。它不等于优化后能节省的时间。若 `other` 居首，先补充宿主计时点。无样本、无超预算和阶段未知须分开处理。
+- 如果 `webPresent` 居首，用同一引擎和固定输入构建完整版本与多个独立对照版本。每次只移除一个视觉层，保留模拟、碰撞和输入。完整版本在前后各跑一遍，中间按正、反顺序测各层。只比较相同预热、像素数、推进次数和资源条件下的 `stages.webPresent.meanMs`。
+- 通过帧摘要检验对照是否实际改变了画面，并检查每个版本重复回放是否稳定。无差异可能是目标未出现。各层差值不能相加，移除一层可能改变遮挡、批次和缓存。对照包只供临时验证。恢复全部图层后，在原版本和优化版本上重新验证像素、实际输入和帧节奏。
+
 ### 每轮只改一个可消融因素
 
 先写假设，例如“列表滚动慢来自视口外条目仍在参与布局”。保存 A，在 B 中改一处，再关闭该优化或恢复旧路径复跑（A′）。适合的对照包括固定数据量切换普通列表与窗口列表、固定内容对比矢量绘制模式、固定模型与轨迹比较媒体是否参与当前场景。若 A′ 回不到基线波动范围，先查环境漂移、缓存或输入差异。
